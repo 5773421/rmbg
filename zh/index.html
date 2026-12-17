@@ -157,6 +157,19 @@
             gap: 1rem;
         }
 
+        .nav-link {
+            color: var(--text-secondary);
+            font-size: 0.8rem;
+            font-family: 'Space Mono', monospace;
+            text-decoration: none;
+            white-space: nowrap;
+            transition: color 0.2s ease;
+        }
+
+        .nav-link:hover {
+            color: var(--accent-green);
+        }
+
         .lang-switch {
             display: flex;
             align-items: center;
@@ -1297,6 +1310,15 @@
                 padding: 1rem;
             }
 
+            .nav-badge {
+                display: none;
+            }
+
+            .footer-links {
+                flex-wrap: wrap;
+                row-gap: 0.75rem;
+            }
+
             .hero {
                 padding: 6rem 1rem 3rem;
             }
@@ -1343,6 +1365,7 @@
     <nav>
         <a href="/" class="logo">RMBG<span>.</span></a>
         <div class="nav-right">
+            <a href="https://photoed.io/zh" class="nav-link" target="_blank">AI 修图</a>
             <div class="nav-badge">
                 <span>离线运行中</span>
             </div>
@@ -1763,8 +1786,6 @@
                 <span style="color: var(--text-muted);">|</span>
                 <span style="color: var(--text-muted); font-size: 0.75rem;">Friends:</span>
                 <a href="https://nanabanana.pro" target="_blank">Nano Banana</a>
-                <a href="https://seedream45.io" target="_blank">Seedream45</a>
-                <a href="https://kling3video.net" target="_blank">Kling 3.0</a>
             </div>
         </div>
         <div class="footer-bottom">
